@@ -1,0 +1,79 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_BingHuoSha" Parent="ClothBase">
+	<ThingName>冰火纱</ThingName>
+	<TexPath>res\Sprs\object\object_ApieceOfCloth</TexPath>
+	<Desc>诸多稀有材料淬炼而成的珍贵纱线，可以用来制作衣物等。</Desc>
+	<Color>F5FFFAFF</Color>
+	<Rate>12</Rate>
+	<Beauty>25</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Flammability>
+		<Flammability>0</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+		<BurningPoint>500</BurningPoint>
+	</Flammability>
+	<Item Lable="Cloth">
+		 <Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="50"/>
+				<SalePrice Value="5000" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="100" />
+				<SalePrice Value="1000" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="50" />
+				<SalePrice Value="1000" />
+			</li>
+		</Prices>
+		<BeMaterial>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<ClothesColorID>7</ClothesColorID>
+			
+			<CostMultiplier>1</CostMultiplier>
+			<NamePrefix>冰火</NamePrefix>
+			
+			<LingShieldWhenBeMain>0.25</LingShieldWhenBeMain>
+			
+			<TemperatureMaxAddWhenBeMain>50</TemperatureMaxAddWhenBeMain>
+			<TemperatureMinAddWhenBeMain>-50</TemperatureMinAddWhenBeMain>
+			
+			<ColorWhenBeMain>F5FFFAFF</ColorWhenBeMain>
+			
+			<MaxHitPointsPerNum>50</MaxHitPointsPerNum>
+			<LingNumberRate>1.5</LingNumberRate>
+			
+			<BurningPointWhenBeMain>500</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			
+			<WorktoMakeRate>2</WorktoMakeRate>
+			<WorktoBuildRate>2</WorktoBuildRate>
+		</BeMaterial>
+		<Rot>
+			<RotSpeed>0</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>
+		<BeMade>
+			<WorkToMake>2000</WorkToMake>
+			<CostItems>
+				<Item name = "Item_Wood" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Light>
+		<Value>90</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>5</Radius>
+		<Color>F5FFFAFF</Color>
+	</Light>
+	</ThingDef>
+</List></ThingDe

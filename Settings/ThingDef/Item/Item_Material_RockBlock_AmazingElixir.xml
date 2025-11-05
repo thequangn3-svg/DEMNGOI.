@@ -1,0 +1,89 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_YuanChuJieJingBlock" Parent="RockBlockBase">
+	<ThingName>原初晶块</ThingName>
+	<TexPath>res\Sprs\object\object_brick</TexPath>	
+	<Desc>原初血肉经淬炼而成的晶块，灰色光泽中透着灵性，质地坚硬却无比轻盈，需要大量的时间来加工。</Desc>
+	<Color>F5FFFAFF</Color>
+	<Rate>12</Rate>
+	<Beauty>25</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Item>
+		<Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="500"/>
+				<SalePrice Value="1000" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="100" />
+				<SalePrice Value="1000" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="2000" />
+			</li>
+		</Prices>
+		<PhysicalLables>
+			<li>GreatThing_Attack</li>
+			<li>GreatThing_Ling</li>
+			<li>Sharp</li>
+		</PhysicalLables>
+		<BeMaterial>
+			<NamePrefix>原初</NamePrefix>
+			<StuffTexPath>res/mattex/mtl_marble</StuffTexPath>
+			
+			<ColorWhenBeMain>F5FFFAFF</ColorWhenBeMain>
+			
+			<CostMultiplier>2</CostMultiplier>
+			
+			<SharpDamageMultiplier>3</SharpDamageMultiplier>
+			<AttackSpeedWhenBeMain>1.0</AttackSpeedWhenBeMain>
+			
+			<MaxHitPointsPerNum>1000</MaxHitPointsPerNum>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<LingNumberRate>0.3</LingNumberRate>
+			
+			<WorkSpeedCoefficientWhenBeMain>5</WorkSpeedCoefficientWhenBeMain>
+						
+			<BeautyWhenBeMain>25</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+			<PracticeEffectivenessWhenBeMain>5</PracticeEffectivenessWhenBeMain>
+			
+			<WorktoMakeRate>10</WorktoMakeRate>
+			<WorktoBuildRate>10</WorktoBuildRate>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>2000</WorkToMake>
+			<CostItems>
+				<Item name = "Item_Wood" count = "1"/>
+			</CostItems>
+		</BeMade> 
+    </Item>
+	<Ling>
+		<AddionLing>100</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.8</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>0</Value>         
+		<Radius>1</Radius>
+		<Failing>0</Failing>
+		<FailRadius>0</FailRadius>
+	</Element>
+	<Light>
+		<Value>90</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>5</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>
+</List></ThingDe

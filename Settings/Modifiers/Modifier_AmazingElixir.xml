@@ -1,0 +1,116 @@
+<ModifierDefs><List>
+	<!--五气朝元丹-->
+	<Modifier Name="Dan_WuQiChaoYuan" Type="Normal">
+		<DisplayName>五气朝元丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<BaseFive>100,100,100,100,100</BaseFive>
+		<Properties>
+			<li Name="IntelligenceSkillEXPConstant" AddP="5"/>
+		</Properties>
+	</Modifier>
+	<!--三花聚顶丹-->
+	<Modifier Name="Dan_SanHuaJuDing" Type="Normal">
+		<DisplayName>三花聚顶丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="MaxAge" AddV="3000"/>
+			<li Name="NpcLingMaxValue" AddV="500000"/>
+		</Properties>
+	</Modifier>
+	<!--行道散-->
+	<Modifier Name="Dan_XingDao" Type="Normal">
+		<DisplayName>行道散</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NeckCountdownAddV" AddV="604800"/>
+			<li Name="AbilityLvAddV" AddV="-810"/>
+			<li Name="GodPenaltyAddV" AddV="-810"/>
+		</Properties>
+	</Modifier>	
+	<!--酬勤丹-->
+	<Modifier Name="Dan_ChouQin" Type="Normal">
+		<DisplayName>酬勤丹</DisplayName>
+		<Desc>大幅提高修炼、历练速度、灵气恢复速度、瓶颈突破率、心境、炼宝速度、炼丹速度、全局工作速度。</Desc>
+		<MaxStack>81</MaxStack>
+		<Duration>81000</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="300"/>
+			<li Name="WorldMapFlySpeedAddP" AddP="10"/>
+			<li Name="LingAbsorbSpeed" AddP="300"/>
+			<li Name="PracticeRateAddPFromDan" AddP="0.7"/>
+			<li Name="MindStateBaseValue" AddV="1000"/>
+			<li Name="FabaoMake_SpeedAddV" AddV="500"/>
+			<li Name="DanMake_SpeedAddV" AddV="500"/>
+			<li Name="GlobalEfficiency" AddP="10"/>
+		</Properties>
+	</Modifier>
+	<!--强身健体散-->
+	<Modifier Name="Dan_QiangShenJianTi" Type="Normal">
+		<DisplayName>强身健体散</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Fight" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="RecoveryPower" AddV="2"/>
+		</Properties>
+	</Modifier>
+	<!--天元凝气散-->
+	<Modifier Name="Dan_TianYuanNingQi" Type="Normal">
+		<DisplayName>天元凝气散</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Qi" Level="20"/>
+		</Skills>
+		<Properties>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="2" />
+		</Properties>
+	</Modifier>
+	<!--炼神丹-->
+	<Modifier Name="Dan_LianShen" Type="Normal">
+		<DisplayName>炼神丹</DisplayName>
+		<Desc></Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="GodCity_MaxResident" AddV="5000000"/>
+			<li Name="MindStateBaseValue" AddV="250"/>
+		</Properties>
+	</Modifier>
+	<!--天机丹-->
+	<Modifier Name="Dan_TianJi" Type="Normal">
+		<DisplayName>天机丹</DisplayName>
+		<Desc>当有事件发生前，会预先给出提示。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>604800</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<WorldFlags>
+			<li>Magic_Prophesy</li>
+		</WorldFlags>
+	</Modifier>
+</List></ModifierDefs>

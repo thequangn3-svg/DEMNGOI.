@@ -1,0 +1,444 @@
+<ThingDefs><List>	
+	<!--五气朝元丹-->
+    <ThingDef Type="Item" Name="Item_Dan_WuQiChaoYuan" Parent="DanBase">
+	    <MaxStack>500</MaxStack>
+	    <ThingName>五气朝元丹</ThingName>
+	    <TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
+	    <Desc>Phục dụng Ngũ Khí Triều Nguyên Đan, ngũ hành viên mãn.</Desc>	
+	    <Rate>7</Rate>	
+	    <Beauty>150</Beauty>
+	    <ElementKind>None</ElementKind>
+	    <Item Lable="Dan">
+		    <Prices>
+			    <TalkType>1</TalkType>
+			    <BaseCount>1</BaseCount>
+			    <li PriceTag="School">
+				    <BuyPrice Value="1000" FriendPoint="5"/>
+				    <SalePrice Value="5000" />
+			    </li>
+			    <li PriceTag="Trade">
+				    <BuyPrice Value="2000" />	
+				    <SalePrice Value="5000" />
+			    </li>
+			    <li PriceTag="Auction">
+				    <BuyPrice Value="100" />
+				    <SalePrice Value="10000" />
+			    </li>
+		    </Prices>
+		    <PhysicalLables>
+			    <li>Smooth2</li>
+			    <li>Hard1</li>
+			    <li>GreatThing_Ling</li>
+		    </PhysicalLables>
+		    <Elixir>
+			    <Modifier>Dan_WuQiChaoYuan</Modifier>
+			    <Fesistance>1</Fesistance>
+		    </Elixir>
+		    <BeMade>
+			    <WorkToMake>12</WorkToMake>
+			    <CostItems>
+				    <Item name = "Item_Wood" count = "5"/>
+			    </CostItems>
+		    </BeMade> 
+	    </Item>
+	    <Element>
+		    <Kind>None</Kind>
+		    <Value>0</Value> 
+	    </Element>
+	    <Light>
+		    <Value>150</Value>
+		    <Failing>0.8</Failing>
+		    <FailRadius>1</FailRadius>
+		    <Radius>20</Radius>
+		    <Color>FFFFFFFF</Color>
+	    </Light>
+    </ThingDef>
+	
+	<!--三花聚顶丹-->
+    <ThingDef Type="Item" Name="Item_Dan_SanHuaJuDing" Parent="DanBase">
+	    <MaxStack>500</MaxStack>
+	    <ThingName>三花聚顶丹</ThingName>
+	    <TexPath>res\Sprs\object\object_DAdanyao05</TexPath>
+	    <Desc>Tam Hoa Tụ Đỉnh Đan: Tăng 3000 năm thọ, linh khí và ngộ đạo đại tăng. Kim Đan kỳ trở lên mới dùng được.</Desc>	
+	    <Rate>1</Rate>	
+	    <Beauty>150</Beauty>
+	    <ElementKind>None</ElementKind>
+	    <Item Lable="Dan">
+		    <Prices>
+			    <TalkType>1</TalkType>
+			    <BaseCount>1</BaseCount>
+			    <li PriceTag="School">
+				    <BuyPrice Value="10000" FriendPoint="5"/>
+				    <SalePrice Value="20000" />
+			    </li>
+			    <li PriceTag="Trade">
+				    <BuyPrice Value="20000" />
+				    <SalePrice Value="20000" />
+			    </li>
+			    <li PriceTag="Auction">
+				    <BuyPrice Value="10000" />
+				    <SalePrice Value="0" />
+			    </li>
+		    </Prices>
+		    <PhysicalLables>
+			    <li>Smooth2</li>
+			    <li>Hard1</li>
+			    <li>GreatThing_Ling</li>
+		    </PhysicalLables>
+		    <Elixir>
+			    <DiscipleOnly>1</DiscipleOnly>
+			    <Modifier>Dan_SanHuaJuDing</Modifier>
+				<TreeExp>300000000</TreeExp>
+			    <Fesistance>1</Fesistance>
+				<Ling>20000</Ling>
+		    </Elixir>
+		    <BeMade>
+			    <WorkToMake>12</WorkToMake>
+			    <CostItems>
+                <Item name = "Item_Wood" count = "5"/>
+			    </CostItems>
+		    </BeMade> 
+	    </Item>
+	    <Element>
+		    <Kind>None</Kind>
+		    <Value>0</Value> 
+	    </Element>
+	    <Light>
+		    <Value>150</Value>
+		    <Failing>0.8</Failing>
+		    <FailRadius>1</FailRadius>
+		    <Radius>20</Radius>
+		    <Color>FFFFFFFF</Color>
+	    </Light>
+    </ThingDef>
+	
+	<!--行道散-->
+    <ThingDef Type="Item" Name="Item_Dan_XingDao" Parent="DanBase">
+	    <MaxStack>500</MaxStack>
+	    <ThingName>行道散</ThingName>
+	    <TexPath>res\Sprs\object\object_FENdanyao03</TexPath>
+	    <Desc>Hành Đạo Tán: Trì hoãn thiên kiếp, giảm thiên khiển và đạo hạnh. Chỉ dùng từ Kim Đan trở lên.</Desc>	
+	    <Rate>1</Rate>	
+	    <Beauty>150</Beauty>
+	    <ElementKind>None</ElementKind>
+	    <Item Lable="Dan">
+		    <Prices>
+			    <TalkType>1</TalkType>
+			    <BaseCount>1</BaseCount>
+			    <li PriceTag="School">
+				    <BuyPrice Value="10000" FriendPoint="5"/>
+				    <SalePrice Value="20000" />
+			    </li>
+			    <li PriceTag="Trade">
+				    <BuyPrice Value="20000" />
+				    <SalePrice Value="20000" />
+			    </li>
+			    <li PriceTag="Auction">
+				    <BuyPrice Value="10000" />
+				    <SalePrice Value="0" />
+			    </li>
+		    </Prices>
+			<FabaoSuffix>沙,砂,尘,粉,瘴</FabaoSuffix>
+		    <PhysicalLables>
+			    <li>Smooth2</li>
+			    <li>Hard1</li>
+			    <li>GreatThing_Ling</li>
+		    </PhysicalLables>
+		    <Elixir>
+			    <DiscipleOnly>1</DiscipleOnly>
+			    <Modifier>Dan_XingDao</Modifier>
+			    <Fesistance>1</Fesistance>
+				<Ling>200000</Ling>
+		    </Elixir>
+		    <BeMade>
+			    <WorkToMake>12</WorkToMake>
+			    <CostItems>
+				    <Item name = "Item_Wood" count = "1"/>
+			    </CostItems>
+		    </BeMade> 
+	    </Item>
+	    <Element>
+		    <Kind>None</Kind>
+		    <Value>0</Value> 
+	    </Element>
+	    <Light>
+		    <Value>150</Value>
+		    <Failing>0.8</Failing>
+		    <FailRadius>1</FailRadius>
+		    <Radius>20</Radius>
+		    <Color>FFFFFFFF</Color>
+	    </Light>
+    </ThingDef>
+	<!--酬勤丹-->
+    <ThingDef Type="Item" Name="Item_Dan_ChouQin" Parent="DanBase">
+	    <MaxStack>500</MaxStack>
+	    <ThingName>酬勤丹</ThingName>
+	    <TexPath>res\Sprs\object\object_XIAOdanyao02</TexPath>
+	    <Desc>Phục dụng Sầu Cần Đan, đại tăng tốc độ tu luyện, lịch luyện, hồi phục linh khí, đột phá bình cảnh, tâm cảnh, luyện bảo, luyện đan và mọi công việc.</Desc>	
+	    <Rate>7</Rate>	
+	    <Beauty>10</Beauty>
+	    <ElementKind>None</ElementKind>
+	    <Item Lable="Dan">
+		    <Prices>
+			    <TalkType>1</TalkType>
+			    <BaseCount>1</BaseCount>
+			    <li PriceTag="School">
+				    <BuyPrice Value="1000" FriendPoint="0"/>
+				    <SalePrice Value="20000" />
+			    </li>
+			    <li PriceTag="Trade">
+				    <BuyPrice Value="2000" />
+				    <SalePrice Value="20000" />
+			    </li>
+			    <li PriceTag="Auction">
+				    <BuyPrice Value="1000" />
+				    <SalePrice Value="0" />
+			    </li>
+		    </Prices>
+		    <PhysicalLables>
+			    <li>Smooth2</li>
+			    <li>Hard1</li>
+			    <li>GreatThing_Ling</li>
+		    </PhysicalLables>
+		    <Elixir>
+			    <Modifier>Dan_ChouQin</Modifier>
+			    <Fesistance>0.9</Fesistance>
+		    </Elixir>
+		    <BeMade>
+			    <WorkToMake>40</WorkToMake>
+			    <CostItems>
+				    <Item name = "Item_Wood" count = "1"/>
+			    </CostItems>
+		    </BeMade> 
+	    </Item>
+	    <Element>
+		    <Kind>None</Kind>
+		    <Value>0</Value> 
+	    </Element>
+	    <Light>
+		    <Value>30</Value>
+		    <Failing>0.8</Failing>
+		    <FailRadius>1</FailRadius>
+		    <Radius>5</Radius>
+		    <Color>FFFFFFFF</Color>
+	    </Light>
+    </ThingDef>
+	<!--强身健体散-->
+    <ThingDef Type="Item" Name="Item_Dan_QiangShenJianTi" Parent="DanBase">
+	    <MaxStack>500</MaxStack>
+	    <ThingName>强身健体散</ThingName>
+	    <TexPath>res\Sprs\object\object_HemostaticDrug04</TexPath>
+	    <Desc>Phục dụng Cường Thân Kiện Thể Tán, vĩnh viễn tăng cường chiến lực và khả năng hồi phục ngoại thương.</Desc>	
+	    <Rate>7</Rate>
+	    <Beauty>10</Beauty>
+	    <ElementKind>None</ElementKind>
+	    <Item Lable="Dan">
+		    <Prices>
+			    <TalkType>1</TalkType>
+			    <BaseCount>1</BaseCount>
+			    <li PriceTag="School">
+				    <BuyPrice Value="1000" FriendPoint="0"/>
+				    <SalePrice Value="2000" />
+			    </li>
+			    <li PriceTag="Trade">
+				    <BuyPrice Value="2000" />
+				    <SalePrice Value="2000" />
+			    </li>
+			    <li PriceTag="Auction">
+				    <BuyPrice Value="1000" />
+				    <SalePrice Value="0" />
+			    </li>
+		    </Prices>
+			<FabaoSuffix>沙,砂,尘,粉,瘴</FabaoSuffix>
+		    <PhysicalLables>
+			    <li>Smooth2</li>
+			    <li>Hard1</li>
+			    <li>GreatThing_Ling</li>
+		    </PhysicalLables>
+		    <Elixir>
+			    <Modifier>Dan_QiangShenJianTi</Modifier>
+			    <Fesistance>1</Fesistance>
+		    </Elixir>
+		    <BeMade>
+			    <WorkToMake>40</WorkToMake>
+			    <CostItems>
+				    <Item name = "Item_Wood" count = "1"/>
+			    </CostItems>
+		    </BeMade> 
+	    </Item>
+	    <Element>
+		    <Kind>None</Kind>
+		    <Value>0</Value> 
+	    </Element>
+	    <Light>
+		    <Value>30</Value>
+		    <Failing>0.8</Failing>
+		    <FailRadius>1</FailRadius>
+		    <Radius>5</Radius>
+		    <Color>FFFFFFFF</Color>
+	    </Light>
+    </ThingDef>
+	<!--天元凝气散-->
+    <ThingDef Type="Item" Name="Item_Dan_TianYuanNingQi" Parent="DanBase">
+	    <MaxStack>500</MaxStack>
+	    <ThingName>天元凝气散</ThingName>
+	    <TexPath>res\Sprs\object\object_guanyinsoil02</TexPath>
+	    <Desc>Phục dụng Thiên Nguyên Ngưng Khí Tán, vĩnh viễn tăng cường cảm khí chi thuật và hồi phục nội thương.</Desc>	
+	    <Rate>7</Rate>	
+	    <Beauty>10</Beauty>
+	    <ElementKind>None</ElementKind>
+	    <Item Lable="Dan">
+		    <Prices>
+			    <TalkType>1</TalkType>
+			    <BaseCount>1</BaseCount>
+			    <li PriceTag="School">
+				    <BuyPrice Value="1000" FriendPoint="0"/>
+				    <SalePrice Value="2000" />
+			    </li>
+			    <li PriceTag="Trade">
+				    <BuyPrice Value="2000" />
+				    <SalePrice Value="2000" />
+			    </li>
+			    <li PriceTag="Auction">
+				    <BuyPrice Value="1000" />
+				    <SalePrice Value="0" />
+			    </li>
+		    </Prices>
+			<FabaoSuffix>沙,砂,尘,粉,瘴</FabaoSuffix>
+		    <PhysicalLables>
+			    <li>Smooth2</li>
+			    <li>Hard1</li>
+			    <li>GreatThing_Ling</li>
+		    </PhysicalLables>
+		    <Elixir>
+			    <Modifier>Dan_TianYuanNingQi</Modifier>
+			    <Fesistance>0</Fesistance>
+		    </Elixir>
+		    <BeMade>
+			    <WorkToMake>400</WorkToMake>
+			    <CostItems>
+				    <Item name = "Item_Wood" count = "9"/>
+			    </CostItems>
+		    </BeMade> 
+	    </Item>
+	    <Element>
+		    <Kind>None</Kind>
+		    <Value>0</Value> 
+	    </Element>
+	    <Light>
+		    <Value>30</Value>
+		    <Failing>0.8</Failing>
+		    <FailRadius>1</FailRadius>
+		    <Radius>5</Radius>
+		    <Color>FFFFFFFF</Color>
+	    </Light>
+    </ThingDef>
+	<!--炼神丹-->
+    <ThingDef Type="Item" Name="Item_Dan_LianShen" Parent="DanBase">
+	    <MaxStack>500</MaxStack>
+	    <ThingName>炼神丹</ThingName>
+	    <TexPath>res\Sprs\object\object_XIAOdanyao05</TexPath>
+	    <Desc>Phục dụng Luyện Thần Đan, vĩnh viễn tăng tâm cảnh và giới hạn Thần Dân.</Desc>	
+	    <Rate>15</Rate>	
+	    <Beauty>150</Beauty>
+	    <ElementKind>None</ElementKind>
+	    <Item Lable="Dan">
+		    <Prices>
+			    <TalkType>1</TalkType>
+			    <BaseCount>1</BaseCount>
+			    <li PriceTag="School">
+				    <BuyPrice Value="1000" FriendPoint="5"/>
+				    <SalePrice Value="200" />
+			    </li>
+			    <li PriceTag="Trade">
+				    <BuyPrice Value="2000" />
+				    <SalePrice Value="2000" />
+			    </li>
+			    <li PriceTag="Auction">
+				    <BuyPrice Value="1000" />
+				    <SalePrice Value="1000" />
+			    </li>
+		    </Prices>
+		    <PhysicalLables>
+			    <li>Smooth2</li>
+			    <li>Hard1</li>
+			    <li>GreatThing_Ling</li>
+		    </PhysicalLables>
+		    <Elixir>
+			    <Modifier>Dan_LianShen</Modifier>
+			    <Fesistance>1</Fesistance>
+		    </Elixir>
+		    <BeMade>
+			    <WorkToMake>400</WorkToMake>
+			    <CostItems>
+				    <Item name = "Item_Wood" count = "3"/>
+			    </CostItems>
+		    </BeMade> 
+	    </Item>
+	    <Element>
+		    <Kind>None</Kind>
+		    <Value>0</Value> 
+	    </Element>
+	    <Light>
+		    <Value>30</Value>
+		    <Failing>0.8</Failing>
+		    <FailRadius>1</FailRadius>
+		    <Radius>5</Radius>
+		    <Color>FFFFFFFF</Color>
+	    </Light>
+    </ThingDef>
+	<!--天机丹-->
+    <ThingDef Type="Item" Name="Item_Dan_TianJi" Parent="DanBase">
+	    <MaxStack>500</MaxStack>
+	    <ThingName>天机丹</ThingName>
+	    <TexPath>res\Sprs\object\object_XIAOdanyao06</TexPath>
+	    <Desc>Phục dụng Thiên Cơ Đan, trong thời gian dài nắm giữ lực lượng tiên tri.</Desc>	
+	    <Rate>10</Rate>	
+	    <Beauty>10</Beauty>
+	    <ElementKind>None</ElementKind>
+	    <Item Lable="Dan">
+		    <Prices>
+			    <TalkType>1</TalkType>
+			    <BaseCount>1</BaseCount>
+			    <li PriceTag="School">
+				    <BuyPrice Value="1000" FriendPoint="5"/>
+				    <SalePrice Value="200" />
+			    </li>
+			    <li PriceTag="Trade">
+				    <BuyPrice Value="2000" />
+				    <SalePrice Value="200" />
+			    </li>
+			    <li PriceTag="Auction">
+				    <BuyPrice Value="1000" />
+				    <SalePrice Value="0" />
+			    </li>
+		    </Prices>
+		    <PhysicalLables>
+			    <li>Smooth2</li>
+			    <li>Hard1</li>
+			    <li>GreatThing_Ling</li>
+		    </PhysicalLables>
+		    <Elixir>
+			    <Modifier>Dan_TianJi</Modifier>
+			    <Fesistance>1</Fesistance>
+		    </Elixir>
+		    <BeMade>
+			    <WorkToMake>40</WorkToMake>
+			    <CostItems>
+				    <Item name = "Item_Wood" count = "1"/>
+			    </CostItems>
+		    </BeMade> 
+	    </Item>
+	    <Element>
+		    <Kind>None</Kind>
+		    <Value>0</Value> 
+	    </Element>
+	    <Light>
+		    <Value>30</Value>
+		    <Failing>0.8</Failing>
+		    <FailRadius>1</FailRadius>
+		    <Radius>5</Radius>
+		    <Color>FFFFFFFF</Color>
+	    </Light>
+    </ThingDef>
+</List></ThingDefs>

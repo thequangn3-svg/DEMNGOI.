@@ -1,0 +1,82 @@
+<DanFormulas><List>
+	<!--五气朝元丹-->
+	<Dan Name="Dan_WuQiChaoYuan">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_WuQiChaoYuan</ItemName>
+		<Level>20</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>50</Count>
+	</Dan>
+	<!--三花聚顶丹-->
+	<Dan Name="Dan_SanHuaJuDing">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_SanHuaJuDing</ItemName>
+		<Level>20</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>50</Count>
+	</Dan>
+	<!--行道散-->
+	<Dan Name="Dan_XingDao">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_XingDao</ItemName>
+		<Level>20</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>50</Count>
+	</Dan>
+	<!--酬勤丹-->
+	<Dan Name="Dan_ChouQin">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_ChouQin</ItemName>
+		<Level>10</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>50</Count>
+	</Dan>
+	<!--强身健体散-->
+	<Dan Name="Dan_QiangShenJianTi">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_QiangShenJianTi</ItemName>
+		<Level>10</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>50</Count>
+	</Dan>
+	<!--天元凝气散-->
+	<Dan Name="Dan_TianYuanNingQi">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_TianYuanNingQi</ItemName>
+		<Level>10</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>50</Count>
+	</Dan>
+	<!--炼神丹-->
+	<Dan Name="Dan_LianShen">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_LianShen</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>20</Count>
+	</Dan>
+	<!--天机丹-->
+	<Dan Name="Dan_TianJi">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_TianJi</ItemName>
+		<Level>10</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>50</Count>
+	</Dan>
+	<!--原初晶块-->
+	<Dan Name="YuanChuJieJingBlock">
+		<Normal>1</Normal>
+		<ItemName>Item_YuanChuJieJingBlock</ItemName>
+		<Level>12</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>20</Count>
+	</Dan>
+	<!--冰火纱-->
+	<Dan Name="BingHuoSha">
+		<Normal>1</Normal>
+		<ItemName>Item_BingHuoSha</ItemName>
+		<Level>12</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>50</Count>
+	</Dan>
+</List></DanFormulas>
